@@ -423,7 +423,6 @@ footer {
 
 <header>
     <nav class="container">
-
         <a href="#home" class="logo">SWETHA<span>.</span></a>
 
         <ul class="nav-links" id="navLinks">
@@ -442,7 +441,6 @@ footer {
             <button class="menu-btn" id="menuBtn"
                 aria-label="Toggle navigation">☰</button>
         </div>
-
     </nav>
 </header>
 
@@ -451,7 +449,6 @@ footer {
 <!-- HOME -->
 <section class="hero container" id="home">
     <div class="hero-content">
-
         <span class="tag">👋 Welcome to my portfolio</span>
 
         <h1>Hi, I'm <span class="gradient">Swetha M</span></h1>
@@ -469,14 +466,12 @@ footer {
             <a href="#projects" class="btn">Explore My Projects ↗</a>
             <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
-
     </div>
 </section>
 
 <!-- ABOUT -->
 <section id="about">
 <div class="container">
-
     <h2 class="section-title">About <span class="gradient">Me</span></h2>
     <p class="section-subtitle">Get to know me better</p>
 
@@ -530,19 +525,16 @@ footer {
             </div>
         </div>
     </div>
-
 </div>
 </section>
 
 <!-- EDUCATION -->
 <section id="education">
 <div class="container">
-
     <h2 class="section-title">My <span class="gradient">Education</span></h2>
     <p class="section-subtitle">Academic background</p>
 
     <div class="grid">
-
         <div class="card">
             <div class="card-icon">🎓</div>
             <div class="year">2025 – 2029</div>
@@ -566,7 +558,6 @@ footer {
             <p>Government High School, K. Anaipatti</p>
             <p><strong>Percentage: 83.60%</strong></p>
         </div>
-
     </div>
 </div>
 </section>
@@ -574,7 +565,6 @@ footer {
 <!-- SKILLS -->
 <section id="skills">
 <div class="container">
-
     <h2 class="section-title">Technical <span class="gradient">Skills</span></h2>
     <p class="section-subtitle">Technologies I work with</p>
 
@@ -594,19 +584,16 @@ footer {
         <span class="skill">Artificial Intelligence</span>
         <span class="skill">Data Science</span>
     </div>
-
 </div>
 </section>
 
 <!-- PROJECTS -->
 <section id="projects">
 <div class="container">
-
     <h2 class="section-title">My <span class="gradient">Projects</span></h2>
     <p class="section-subtitle">Projects and ideas I have worked on</p>
 
     <div class="grid">
-
         <div class="card project-card">
             <div class="card-icon">🏙️</div>
             <h3>CivicSaathi AI</h3>
@@ -676,7 +663,6 @@ footer {
             <p>A healthcare recommendation project exploring AI-based approaches for personalized information.</p>
             <span class="project-label">MACHINE LEARNING</span>
         </div>
-
     </div>
 </div>
 </section>
@@ -684,12 +670,10 @@ footer {
 <!-- CERTIFICATES -->
 <section id="certificates">
 <div class="container">
-
     <h2 class="section-title">My <span class="gradient">Certificates</span></h2>
     <p class="section-subtitle">Courses and certifications</p>
 
     <div class="grid">
-
         <div class="card cert-card">
             <div class="card-icon">🏅</div>
             <h3>Agentic AI Foundations Associate</h3>
@@ -720,13 +704,6 @@ footer {
 
         <div class="card cert-card">
             <div class="card-icon">🏅</div>
-            <h3>DSA Using Java</h3>
-            <p>NPTEL – Score: 70.41%</p>
-            <div class="provider">NPTEL</div>
-        </div>
-
-        <div class="card cert-card">
-            <div class="card-icon">🏅</div>
             <h3>MongoDB Core and Overview</h3>
             <p>MongoDB</p>
             <div class="provider">MONGODB</div>
@@ -752,7 +729,6 @@ footer {
             <p>GeeksforGeeks</p>
             <div class="provider">GEEKSFORGEEKS</div>
         </div>
-
     </div>
 </div>
 </section>
@@ -760,12 +736,10 @@ footer {
 <!-- CONTACT -->
 <section id="contact">
 <div class="container">
-
     <h2 class="section-title">Contact <span class="gradient">Me</span></h2>
     <p class="section-subtitle">Let's connect and build something amazing</p>
 
     <div class="contact-box">
-
         <div class="card-icon">💌</div>
 
         <h3>Have an opportunity or project in mind?</h3>
@@ -780,7 +754,6 @@ footer {
         </a>
 
         <div class="contact-links">
-
             <a class="btn btn-outline"
                href="https://github.com/swethamaharaja776-max"
                target="_blank" rel="noopener noreferrer">
@@ -792,9 +765,7 @@ footer {
                target="_blank" rel="noopener noreferrer">
                 LinkedIn ↗
             </a>
-
         </div>
-
     </div>
 </div>
 </section>
@@ -807,7 +778,6 @@ footer {
 </footer>
 
 <script>
-
 // DARK MODE / LIGHT MODE
 
 const themeBtn = document.getElementById("themeBtn");
@@ -825,7 +795,6 @@ if (savedTheme === "light") {
 
 // Toggle theme
 themeBtn.addEventListener("click", function() {
-
     document.body.classList.toggle("light");
 
     if (document.body.classList.contains("light")) {
@@ -835,7 +804,6 @@ themeBtn.addEventListener("click", function() {
         themeBtn.textContent = "☀️";
         localStorage.setItem("swetha-theme", "dark");
     }
-
 });
 
 // MOBILE MENU
@@ -853,7 +821,6 @@ document.querySelectorAll(".nav-links a").forEach(function(link) {
         navLinks.classList.remove("active");
     });
 });
-
 </script>
 
 </body>
